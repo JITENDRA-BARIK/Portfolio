@@ -377,7 +377,10 @@ export default function Home() {
     <main>
       <a className="skip-link" href="#main">Skip to content</a>
       <header className="topbar">
-        <a className="wordmark" href="#top" aria-label="Jitendra Barik, home">Jitendra Barik<span>.</span></a>
+        <a className="wordmark brand-link" href="#top" aria-label="Jitendra Barik, home">
+          <Image src="/jitendra-avatar.svg" alt="" width={44} height={44} priority className="brand-avatar" />
+          Jitendra Barik<span className="period">.</span>
+        </a>
         <nav className={menuOpen ? "nav-links open" : "nav-links"} aria-label="Main navigation">
           <a href="#about" onClick={closeMenu}>About</a><a href="#projects" onClick={closeMenu}>Projects</a><a href="#skills" onClick={closeMenu}>Skills</a><a href="#contact" onClick={closeMenu}>Contact</a>
         </nav>
